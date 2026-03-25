@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background: #2e7d32;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.active {
+    border-bottom: 2px solid yellow;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: #a5d6a7;
+}
+
+.btn {
+    background: green;
+    color: white;
+    padding: 10px;
+}
+
+.gallery img {
+    width: 300px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+}
